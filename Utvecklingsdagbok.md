@@ -1,3 +1,10 @@
+### 2019-04-11
+Gjort klart index mobil tror jag. Gjort klart about html mobil
+
+Ska börja med en tredje html
+
+fick problem med underkategorierna samt att förstora material icons. men det löste sig
+
 ### 2019-04-10
 Gjort det mesta på mobil index. 
 
