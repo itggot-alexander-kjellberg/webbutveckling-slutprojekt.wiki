@@ -1,3 +1,10 @@
+### 2019-04-25
+Gjort mycket på desktop layout samt börjat med about layout. Gjorde om skissen till desktop. Anpassade index och about till den nya layouten. 
+
+Fick lite problem med listan som är på sidan av desktop men der löste sig med border-box 
+
+Nästa gång ska jag göra mer på about.html
+
 ### 2019-04-11
 Gjort klart index mobil tror jag. Gjort klart about html mobil
 
