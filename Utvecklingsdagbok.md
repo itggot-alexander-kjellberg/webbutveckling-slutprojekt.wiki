@@ -1,3 +1,10 @@
+### 2019-05-02
+Gjort mycket på produkt sidan och övrig content
+
+Nästa gång ska jag fylla ut med mer content på index
+
+Jag fick inga direkta problem men fick använda overflow-x: scroll och max-width: för första gången så de var la helt ok kul?
+
 ### 2019-04-25
 Gjort mycket på desktop layout samt börjat med about layout. Gjorde om skissen till desktop. Anpassade index och about till den nya layouten. 
 
