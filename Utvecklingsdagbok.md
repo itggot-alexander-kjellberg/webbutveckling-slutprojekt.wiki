@@ -1,3 +1,10 @@
+### 2019-05-09
+Fixat fina transitions för hamburgermenu i mobile. givit lite borders. Ändrat så att overflow-x/y är olika i mobile och desktop på produkt.index. 
+
+Nu skall det fyllas på med content. Förutom att det saknas lite content så är hemsidan i stora drag klar
+
+Jag hade problem med java och css koppling men med david som bollplank lyckades jag diskret implementera java och koppla det korrect med css.
+
 ### 2019-05-02
 Gjort mycket på produkt sidan och övrig content
 
