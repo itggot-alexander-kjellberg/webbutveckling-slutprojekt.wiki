@@ -1,7 +1,10 @@
 ### 2019-05-09
+Mycket photoshoppande har gjorts och mer content har lagts till. Sidan kan nu anses som färdig
+
+### 2019-05-09
 Fixat fina transitions för hamburgermenu i mobile. givit lite borders. Ändrat så att overflow-x/y är olika i mobile och desktop på produkt.index. Photoshoppat mer, laggt till mer content i index
 
-Nu skall det fyllas på med content. Förutom att det saknas lite content så är hemsidan i stora drag klar
+Nu skall det fyllas på med content. Förutom det så är hemsidan i stora drag klar
 
 Jag hade problem med java och css koppling men med david som bollplank lyckades jag diskret implementera java och koppla det korrect med css.
 
